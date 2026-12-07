@@ -1,0 +1,296 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f1f5f9;
+    color: #1e293b;
+    padding: 20px;
+}
+
+.container {
+    max-width: 940px;
+    margin: 0 auto;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+header h1 {
+    color: #0f172a;
+    margin-bottom: 6px;
+    font-size: 28px;
+}
+
+header p {
+    color: #475569;
+    font-size: 15px;
+}
+
+.status-text {
+    margin-top: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    color: #2563eb;
+}
+
+/* Tab цэс */
+.tabs {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 24px;
+}
+
+.tab-btn {
+    padding: 12px 24px;
+    font-size: 15px;
+    font-weight: 700;
+    border: 2px solid #2563eb;
+    border-radius: 8px;
+    background-color: #ffffff;
+    color: #2563eb;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.tab-btn.active, .tab-btn:hover {
+    background-color: #2563eb;
+    color: #ffffff;
+}
+
+/* Дүрмийн товчлуурууд */
+.button-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+    gap: 10px;
+    margin-bottom: 24px;
+}
+
+.grammar-btn {
+    background-color: #ffffff;
+    border: 2px solid #cbd5e1;
+    border-radius: 8px;
+    padding: 12px 10px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #1e293b;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    text-align: center;
+}
+
+.grammar-btn:hover {
+    border-color: #2563eb;
+    background-color: #eff6ff;
+}
+
+.grammar-btn.active {
+    background-color: #2563eb;
+    color: #ffffff;
+    border-color: #2563eb;
+}
+
+.card {
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 24px;
+    box-shadow: 0 4px 14px rgba(15, 23, 42, 0.06);
+}
+
+#grammar-title {
+    color: #0f172a;
+    margin-bottom: 6px;
+}
+
+.formula {
+    color: #2563eb;
+    font-weight: 600;
+    margin-bottom: 18px;
+    font-size: 15px;
+}
+
+.hidden {
+    display: none !important;
+}
+
+/* Хэзээ хэрэглэх ба Ялгаа хэсэг */
+.info-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 14px;
+    margin-bottom: 20px;
+}
+
+.info-box {
+    padding: 14px 16px;
+    border-radius: 8px;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.info-box h4 {
+    margin-bottom: 6px;
+    font-size: 15px;
+}
+
+.usage {
+    background-color: #f8fafc;
+    border: 1px solid #cbd5e1;
+}
+
+.usage h4 {
+    color: #0f172a;
+}
+
+.keywords {
+    margin-top: 8px;
+    font-size: 13px;
+    color: #334155;
+}
+
+.keywords span {
+    font-style: italic;
+    color: #2563eb;
+}
+
+.difference {
+    background-color: #fffbeb;
+    border: 1px solid #fde68a;
+}
+
+.difference h4 {
+    color: #b45309;
+}
+
+/* Жишээ өгүүлбэрүүд */
+.examples {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.example-box {
+    padding: 14px 16px;
+    border-radius: 8px;
+    border-left: 5px solid;
+}
+
+.positive { background-color: #f0fdf4; border-color: #22c55e; }
+.negative { background-color: #fef2f2; border-color: #ef4444; }
+.question { background-color: #eff6ff; border-color: #3b82f6; }
+
+.badge {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: 700;
+    padding: 3px 8px;
+    border-radius: 4px;
+    margin-bottom: 6px;
+}
+
+.positive .badge { background: #dcfce7; color: #15803d; }
+.negative .badge { background: #fee2e2; color: #b91c1c; }
+.question .badge { background: #dbeafe; color: #1d4ed8; }
+
+.en-text {
+    font-size: 18px;
+    font-weight: 600;
+    color: #0f172a;
+    margin-bottom: 4px;
+}
+
+.mn-text {
+    font-size: 14px;
+    color: #475569;
+}
+
+/* Үйл үгийн хүснэгт */
+.verb-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 18px;
+}
+
+#verb-search {
+    padding: 10px 14px;
+    border: 2px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 14px;
+    width: 260px;
+    outline: none;
+}
+
+#verb-search:focus {
+    border-color: #2563eb;
+}
+
+.table-wrapper {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+th, td {
+    padding: 12px 14px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+th {
+    background-color: #f8fafc;
+    color: #334155;
+    font-weight: 700;
+}
+
+tr:hover {
+    background-color: #f8fafc;
+}
+
+.verb-type {
+    font-size: 12px;
+    padding: 3px 8px;
+    border-radius: 4px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.irregular { background-color: #fef3c7; color: #b45309; }
+.regular { background-color: #e0e7ff; color: #4338ca; }
+
+/* MEDIA QUERIES */
+@media (max-width: 900px) {
+    body { padding: 16px; }
+    .button-grid { grid-template-columns: repeat(2, 1fr); }
+    .card { padding: 20px; }
+}
+
+@media (max-width: 600px) {
+    body { padding: 12px; }
+    header h1 { font-size: 22px; }
+    header p { font-size: 13px; }
+    .tabs { flex-direction: column; gap: 8px; }
+    .tab-btn { width: 100%; padding: 10px 16px; font-size: 14px; }
+    .button-grid { grid-template-columns: repeat(2, 1fr); gap: 8px; }
+    .grammar-btn { padding: 10px 8px; font-size: 13px; }
+    .card { padding: 16px; border-radius: 10px; }
+    #grammar-title { font-size: 19px; }
+    .formula { font-size: 13px; line-height: 1.5; }
+    .info-grid { grid-template-columns: 1fr; }
+    .en-text { font-size: 16px; }
+    .verb-header { flex-direction: column; align-items: stretch; }
+    .verb-header h2 { font-size: 18px; }
+    #verb-search { width: 100%; }
+    th, td { padding: 9px 8px; font-size: 13px; }
+}

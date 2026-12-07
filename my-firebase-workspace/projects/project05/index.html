@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Англи хэлний 10 дүрэм ба Үйл үгс</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Англи хэлний 10 дүрэм & Үйл үгс</h1>
+            <p>Дүрэм бүрийн бүтэц, хэзээ хэрэглэх тайлбар, ялгаа болон жишээ өгүүлбэрүүд</p>
+        </header>
+
+        <!-- Үндсэн цэс (Tab) -->
+        <div class="tabs">
+            <button class="tab-btn active" onclick="switchTab('grammar-section', this)">10 Дүрэм (+ / - / ?)</button>
+            <button class="tab-btn" onclick="switchTab('verb-section', this)">Үйл үгс (Verbs V1/V2/V3)</button>
+        </div>
+
+        <!-- 1. ДҮРМИЙН ХЭСЭГ -->
+        <div id="grammar-section">
+            <div id="grammar-buttons" class="button-grid"></div>
+
+            <div id="grammar-display" class="card">
+                <h2 id="grammar-title">Дүрэм сонгоно уу</h2>
+                <p id="grammar-formula" class="formula"></p>
+
+                <!-- Хэзээ хэрэглэх ба Ялгаа -->
+                <div id="grammar-info" class="info-grid hidden">
+                    <div class="info-box usage">
+                        <h4>Хэзээ хэрэглэх вэ?</h4>
+                        <p id="grammar-usage"></p>
+                        <p class="keywords"><strong>Түлхүүр үгс:</strong> <span id="grammar-keywords"></span></p>
+                    </div>
+                    <div class="info-box difference">
+                        <h4>Бусад дүрмээс ялгарах онцлог</h4>
+                        <p id="grammar-diff"></p>
+                    </div>
+                </div>
+
+                <!-- + - ? Жишээ өгүүлбэрүүд -->
+                <div id="examples-container" class="examples hidden">
+                    <div class="example-box positive">
+                        <span class="badge">+ Батлах</span>
+                        <p id="ex-pos-en" class="en-text"></p>
+                        <p id="ex-pos-mn" class="mn-text"></p>
+                    </div>
+
+                    <div class="example-box negative">
+                        <span class="badge">- Үгүйсгэх</span>
+                        <p id="ex-neg-en" class="en-text"></p>
+                        <p id="ex-neg-mn" class="mn-text"></p>
+                    </div>
+
+                    <div class="example-box question">
+                        <span class="badge">? Асуух</span>
+                        <p id="ex-que-en" class="en-text"></p>
+                        <p id="ex-que-mn" class="mn-text"></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 2. ҮЙЛ ҮГСИЙН ХЭСЭГ -->
+        <div id="verb-section" class="hidden">
+            <div class="card">
+                <div class="verb-header">
+                    <h2>Түгээмэл үйл үгс (V1 - V2 - V3)</h2>
+                    <input type="text" id="verb-search" placeholder="Үйл үг хайх (жишээ нь: go, явах)...">
+                </div>
+
+                <div class="table-wrapper">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Төрөл</th>
+                                <th>V1 (Одоо)</th>
+                                <th>V2 (Өнгөрсөн)</th>
+                                <th>V3 (Төгссөн)</th>
+                                <th>Монгол утга</th>
+                            </tr>
+                        </thead>
+                        <tbody id="verb-table-body"></tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script type="module" src="script.js"></script>
+</body>
+</html>
